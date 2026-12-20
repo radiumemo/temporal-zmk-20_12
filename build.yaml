@@ -1,8 +1,11 @@
 ---
 include:
   - board: nice_nano//zmk
-    shield: temporal_left nice_view
+    shield: temporal_left
     artifact-name: temporal_left
   - board: nice_nano//zmk
-    shield: temporal_right nice_view
+    shield: temporal_right
     artifact-name: temporal_right
+  - board: nice_nano//zmk
+    shield: settings_reset
+    artifact-name: settings_reset
